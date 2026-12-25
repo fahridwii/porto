@@ -2,3 +2,4 @@ Web Porto:
 -Tampilan awal
 -Tentang diri
 -Konek ke porto lain
+-Tampilan cukup aetethic
